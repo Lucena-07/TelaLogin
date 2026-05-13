@@ -1,0 +1,21 @@
+{
+  "name": "Meu Login Seguro PWA",
+  "short_name": "LoginPWA",
+  "description": "Exemplo de tela de login progressiva",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#2600ff",
+  "theme_color": "#2600ff",
+  "icons": [
+    {
+      "src": "https://www.paitomotors.com.br/lamborghini-aventador-2021-p659.html",
+      "sizes": "736x736",
+      "type": "image/png"
+    },
+    {
+      "src": "https://www.autogespot.pt/bugatti-la-voiture-noire/2023/07/10",
+      "sizes": "2540x1728",
+      "type": "image/png"
+    }
+  ]
+}
